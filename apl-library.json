@@ -1,0 +1,18 @@
+{
+  "name": "ijson",
+  "version": "1.0.0",
+  "title": "مكتبة ijson للغة APL",
+  "description": "قراءة JSON متدفقة. كلمات عربية للغة APL تلف حزمة ijson.",
+  "entry": "ijson_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ijson"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ijson"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ijson"
+}
